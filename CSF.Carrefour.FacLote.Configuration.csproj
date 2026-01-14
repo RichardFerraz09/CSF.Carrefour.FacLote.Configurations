@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B9664E60-32C1-4077-88CA-2A71BB36685D}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CSF.Carrefour.FacLote.Configuration</RootNamespace>
+    <AssemblyName>CSF.Carrefour.FacLote.Configuration</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AuxiliaryBases, Version=2.7.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\AuxiliaryBases.2.7.0\lib\net461\AuxiliaryBases.dll</HintPath>
+    </Reference>
+    <Reference Include="BaseMultiDelimitada, Version=1.2.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\BaseMultiDelimitada.1.2.0\lib\net40\BaseMultiDelimitada.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.Core, Version=5.0.0.0, Culture=neutral, PublicKeyToken=407dd0808d44fbdc, processorArchitecture=MSIL">
+      <HintPath>packages\Castle.Core.5.2.1\lib\net462\Castle.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="clsPasswordPack, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\clsPasswordPack.1.0.0\lib\clsPasswordPack.dll</HintPath>
+    </Reference>
+    <Reference Include="clsSQLServerSimples, Version=1.0.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\clsSQLServerSimples.1.0.1.0\lib\net40\clsSQLServerSimples.dll</HintPath>
+    </Reference>
+    <Reference Include="Core.CCM, Version=3.6.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Core.CCM.3.6.2\lib\net452\Core.CCM.dll</HintPath>
+    </Reference>
+    <Reference Include="Core.GerarAleatorios, Version=1.1.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Core.GerarAleatorios.1.1.1\lib\net452\Core.GerarAleatorios.dll</HintPath>
+    </Reference>
+    <Reference Include="Core.GetDateNow, Version=1.2.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Core.GetDateNow.1.2.0\lib\net451\Core.GetDateNow.dll</HintPath>
+    </Reference>
+    <Reference Include="Core.Process.FileSplitter, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Core.Process.FileSplitter.1.1.0-CI-20220617-143505\lib\net45\Core.Process.FileSplitter.dll</HintPath>
+    </Reference>
+    <Reference Include="CoreDigitalpost, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\CoreDigitalpost.1.3.0.1\lib\net40\CoreDigitalpost.dll</HintPath>
+    </Reference>
+    <Reference Include="DP.Core.Process.HiperTarget, Version=1.11.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\DP.Core.Process.HiperTarget.1.11.1\lib\net452\DP.Core.Process.HiperTarget.dll</HintPath>
+    </Reference>
+    <Reference Include="GenerateGenericGuid, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\GenerateGenericGuid.1.1.0\lib\net451\GenerateGenericGuid.dll</HintPath>
+    </Reference>
+    <Reference Include="GravarBaseFixa, Version=3.5.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\GravarBaseFixa.3.5.2\lib\net461\GravarBaseFixa.dll</HintPath>
+    </Reference>
+    <Reference Include="HS.Basis.Extension, Version=1.0.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\HS.Basis.Extension.1.0.2\lib\net452\HS.Basis.Extension.dll</HintPath>
+    </Reference>
+    <Reference Include="HS.DocumentManagement.WebAPI.Model, Version=1.2.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\HS.DocumentManagement.WebAPI.Model.1.2.2.1\lib\net452\HS.DocumentManagement.WebAPI.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="HS.Process.Input.MultilineDelimited, Version=1.1.0.32232, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\HS.Process.Input.MultilineDelimited.1.1.0.32232\lib\net45\HS.Process.Input.MultilineDelimited.dll</HintPath>
+    </Reference>
+    <Reference Include="HS.RTM.ClientMQ, Version=1.0.0.42843, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\HS.RTM.Client.2.0.0\lib\net40\HS.RTM.ClientMQ.dll</HintPath>
+    </Reference>
+    <Reference Include="HS.RTM.Service.Model, Version=1.0.26.23806, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\HS.RTM.Service.Model.1.0.26\lib\net40\HS.RTM.Service.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.TimeProvider, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.TimeProvider.8.0.0\lib\net462\Microsoft.Bcl.TimeProvider.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Moq, Version=4.20.72.0, Culture=neutral, PublicKeyToken=69f491c39445e920, processorArchitecture=MSIL">
+      <HintPath>packages\Moq.4.20.72\lib\net462\Moq.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Papelaria, Version=3.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Papelaria.3.5.0\lib\net40\Papelaria.dll</HintPath>
+    </Reference>
+    <Reference Include="Polly, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc, processorArchitecture=MSIL">
+      <HintPath>packages\Polly.8.6.5\lib\net472\Polly.dll</HintPath>
+    </Reference>
+    <Reference Include="Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc, processorArchitecture=MSIL">
+      <HintPath>packages\Polly.Core.8.6.5\lib\net472\Polly.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="PreProcessar, Version=1.6.0.33410, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\PreProcessar.1.6.0.33410\lib\net461\PreProcessar.dll</HintPath>
+    </Reference>
+    <Reference Include="Seguranca, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Seguranca.1.0.0\lib\Seguranca.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.ComponentModel.Annotations.4.5.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.6.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.Client.5.2.6\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TratarCampos, Version=1.0.1.31100, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\TrataCampos.1.1.0\lib\TratarCampos.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Constantes.cs" />
+    <Compile Include="GeradorXML.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 e x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="recursos\LAYOUT_ENTRADA_CORE.xml" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

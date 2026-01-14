@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <Campos>
+    <Nome>@Cab</Nome>
+    <Inicio>1</Inicio>
+    <Tamanho>2</Tamanho>
+    <Tipo>RH</Tipo>
+  </Campos>
+  <Campos>
+    <Nome>@TC</Nome>
+    <Inicio>-1</Inicio>
+    <Tamanho>-1</Tamanho>
+    <Tipo />
+  </Campos>
+  <Campos>
+    <Nome>@Inicio</Nome>
+    <Inicio>-1</Inicio>
+    <Tamanho>-1</Tamanho>
+    <Tipo>00</Tipo>
+  </Campos>
+  <Campos>
+    <Nome>LOTE_FAC</Nome>
+    <Inicio>3</Inicio>
+    <Tamanho>5</Tamanho>
+    <Tipo>00</Tipo>
+  </Campos>
+</NewDataSet>
